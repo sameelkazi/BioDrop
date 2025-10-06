@@ -1,0 +1,38 @@
+{
+  "name": "Sameel Kazi",
+  "displayName": "Sameel Kazi",
+  "type": "personal",
+  "bio": "Full Stack Developer passionate about cloud-native technologies and open source contributions. Hacktoberfest 2024 participant.",
+  "avatar": "https://github.com/sameelkazi.png",
+  "links": [
+    {
+      "name": "Follow me on GitHub",
+      "url": "https://github.com/sameelkazi",
+      "icon": "FaGithub"
+    }
+  ],
+  "milestones": [
+    {
+      "title": "Started coding journey",
+      "date": "2020-01-01",
+      "icon": "FaCode",
+      "color": "blue",
+      "description": "Beginning of my programming adventure"
+    },
+    {
+      "title": "First Open Source Contribution",
+      "date": "2024-10-05", 
+      "icon": "FaCodeBranch",
+      "color": "green",
+      "description": "Made first meaningful contributions to open source during Hacktoberfest 2024"
+    }
+  ],
+  "tags": [
+    "Open Source",
+    "JavaScript", 
+    "Python",
+    "Cloud Native",
+    "Kubernetes",
+    "Developer"
+  ]
+}
